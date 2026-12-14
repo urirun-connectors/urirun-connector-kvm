@@ -1,0 +1,686 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "app://host/desktop/command/launch",
+      "scheme": "app",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "app://host/desktop/command/launch"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "app://host/desktop/query/list",
+      "scheme": "app",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "app://host/desktop/query/list"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/a11y/command/act",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/a11y/command/act"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/abs/command/click",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/abs/command/click"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/browser/query/sessions",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/browser/query/sessions"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/cdp/page/command/dom-click",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/cdp/page/command/dom-click"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/cdp/page/command/dom-fill",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/cdp/page/command/dom-fill"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/cdp/page/command/navigate",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/cdp/page/command/navigate"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/cdp/page/query/dom-extract-form",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/cdp/page/query/dom-extract-form"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/cdp/page/query/eval",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/cdp/page/query/eval"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/cdp/page/query/ready",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/cdp/page/query/ready"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/cdp/session/command/ensure",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/cdp/session/command/ensure"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/cdp/session/query/ready",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/cdp/session/query/ready"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/cdp/session/query/status",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/cdp/session/query/status"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/display/query/info",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/display/query/info"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/doctor/query/report",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/env/query/profile",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/env/query/profile"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/click",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/click"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/double-click",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/double-click"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/drag-and-drop",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/drag-and-drop"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/hover",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/hover"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/key",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/key"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/middle-click",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/middle-click"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/move",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/move"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/right-click",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/right-click"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/scroll",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/scroll"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/triple-click",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/triple-click"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/type",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/type"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/input/command/wait",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/input/command/wait"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/proc/command/kill",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/proc/command/kill"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/ready/query/resolve",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ready/query/resolve"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/runner/command/execute",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/runner/command/execute"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/screen/query/capture",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/screen/query/capture"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/surface/query/current",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/surface/query/current"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/task/command/run",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/task/command/run"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/ui/command/act",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/command/act"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/ui/command/click",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/command/click"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/ui/command/click-text",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/command/click-text"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/ui/command/fill",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/command/fill"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/ui/command/type-verified",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/command/type-verified"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/ui/query/find",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/query/find"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/ui/query/locate",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/query/locate"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/ui/query/strategies",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/query/strategies"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/ui/query/verify",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/query/verify"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/ui/query/wait",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/ui/query/wait"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/vnc/command/click",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/vnc/command/click"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/vnc/command/key",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/vnc/command/key"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/vnc/command/type",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/vnc/command/type"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/vnc/query/capture",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/vnc/query/capture"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/vnc/query/find",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/vnc/query/find"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/vnc/query/status",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/vnc/query/status"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/window/command/close",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/window/command/close"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/window/command/focus",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/window/command/focus"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/window/command/maximize",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/window/command/maximize"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "write"
+      ],
+      "id": "kvm://host/window/command/restore",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/window/command/restore"
+    },
+    {
+      "content_sha256": "sha256:776dc0a0c38a0558bd0bb49e755b15cdcac864e1e39c6afd3559cdc8dfcdf04a",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm://host/window/query/list",
+      "scheme": "kvm",
+      "source_id": "KVM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_kvm/connector.manifest.json",
+      "uri": "kvm://host/window/query/list"
+    }
+  ],
+  "entry_count": 56,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "KVM_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_kvm/connector.registry.policy",
+  "spec_sha256": "sha256:6a132f50dd9a24a996e2dd191ce60057ea8725f724a385a6a33531d58242dccc",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
