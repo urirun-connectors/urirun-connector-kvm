@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:057d47693795cf390ce564f8bda25706516e975913d66ed3ecaa29f1b087cd18",
+  "entryCount": 56,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:31f181bf2425d485e0e6e1e3aa494aefff2743b781554daf5da3bde4916b5d88",
+      "format": "toon@1",
+      "path": "urirun_connector_kvm/generated/kvm-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "KVM_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:aaa7ae673db2620e166288b38d7e1af7aa8297b7843760996cec333f9b838c5f",
+  "source": "urirun_connector_kvm/connector.registry.policy",
+  "specSha256": "sha256:6a132f50dd9a24a996e2dd191ce60057ea8725f724a385a6a33531d58242dccc",
+  "target": "urirun_connector_kvm/generated/kvm-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
